@@ -15,6 +15,22 @@
 
 ## `STAGE 01` — FEATURED PROJECTS
 
+### 🧩 IntelliPlan
+`JAVA 21` `SPRING BOOT` `POSTGRESQL` `THYMELEAF` `MAVEN`
+
+A web application for personal and academic planning, bringing tasks, projects, studies, appointments, habits, and notifications together in one platform.
+
+- Developed the **Back-End**, taking responsibility for its architecture, database structure, business rules, and system integrations.
+- Built with a modular monolith architecture and layered separation of responsibilities.
+- Includes REST APIs documented with OpenAPI/Swagger, DTOs, data validation, and session-based authentication with Spring Security.
+- Integrates external services such as BrasilAPI and IBGE Localidades.
+
+**Team project:** I worked on the Back-End, while Laís Campos was responsible for the Front-End.
+
+**[ ▶ Explore the repository](https://github.com/ItsMazzu/intelliplan)**
+
+---
+
 ### 🛡️ Mini SIEM Simulator
 `PYTHON` `SQLITE` `PYTEST`
 
@@ -55,8 +71,9 @@ My contributions include creating visual assets and editing the opening cutscene
 
 | Category | Tools & Technologies |
 | --- | --- |
-| Programming | Python · C# · Java |
-| Web Development | HTML · CSS · JavaScript · React |
+| Programming | Python · Java · C# |
+| Web Development | HTML · CSS · JavaScript · React · Thymeleaf |
+| Backend | Spring Boot · REST APIs · Maven |
 | Databases | SQL · PostgreSQL · MongoDB · SQLite |
 | Tools | Git · GitHub |
 | Testing | Pytest · Software testing fundamentals |
@@ -74,6 +91,7 @@ I enjoy investigating unexpected behavior, understanding how systems work, and o
 - **Quality Assurance:** testing, debugging, and software reliability.
 - **Data & BI:** SQL, data analysis, and turning information into useful insights.
 - **Software Development:** application structure, databases, and problem-solving.
+- **Cybersecurity:** defensive security, vulnerability investigation, and understanding suspicious activity.
 
 My projects reflect what I'm learning through academic work, personal experiments, and independent study.
 
